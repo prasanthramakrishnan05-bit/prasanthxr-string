@@ -1,0 +1,10 @@
+{
+  "name": "prasanthxr-string",
+  "version": "1.0.0",
+  "description": "Reusable JavaScript string utility functions",
+  "license": "MIT",
+  "author": "Sastha Prasanth Ramakrishna",
+  "type": "module",
+  "main": "index.js"
+}
+ 
